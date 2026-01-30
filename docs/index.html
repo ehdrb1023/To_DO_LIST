@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang = "ko">
+  <head>
+    <meta charset = "UTF-8"/>
+    <meta name = "viewport" content="width=device-width, initial-scale = 1.0"/>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class ="page">
+      <section class = "board">
+        <!-- 위에 title -->
+        <div class = "top">
+          <div class = "box title">TO_DO_LIST</div>
+        </div>
+        <!-- 일정 box, 추가 버튼 -->
+        <div class = "head">
+          <div class = "box to_do_head">일정</div>
+          <button id = "addBtn" class = "btn" type = "button">추가</button>
+        </div>
+        <!-- 일정 리스트 -->
+        <div class = "body">
+          <div class = "listbox">
+            <ul id = "list"></ul>
+          </div>
+        </div>
+      </section>
+      <!-- 추가 버튼 눌렀을 때, modal -->
+      <!-- https://myeongsu0257.tistory.com/147 -->
+      <div id = "modal">
+        <div id = "modalbody">
+          <span id = "closeBtn">&times;</span>
+          <p id = "modaltitle">일정 추가</p>
+          <form id = "todoform" class = "form">
+            <label class = "field">
+              <span class = "field_label">Due date</span>
+              <!-- https://axce.tistory.com/31 -->
+              <input id = "dateinput" type = "date"/>
+            </label>
+            <label class = "field">
+              <span class = "field_label">내용</span>
+              <input id = "textinput" type = "text" required>
+            </label>
+
+            <div class = "form_action">
+              <button class = "btn2" type = "submit">추가</button>
+              <button id = "cancelBtn" class = "btn2" type = "button">취소</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <script src = "./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,220 @@
+:root{
+  --text: #0b0f17;
+  --bg: #e5e7eb;
+  --box-bg: #ffffff;
+  --line: #a5a5a5;
+  --field-bg: #c9daeb;
+  --content-width: 420px;
+}
+
+* { box-sizing: border-box; }
+
+html, body{
+  height: 100%;
+}
+
+body{
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.page{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px 16px;
+}
+
+.board{
+  width: 640px;
+  background-color: #b8b8b8;
+  border: 1px solid var(--line);
+  padding: 22px 18px 22px;
+}
+
+.box {
+  border: 1px solid var(--line);
+  background-color: #ffffff;
+  padding: 12px 14px;
+}
+
+.top{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+/* TO_DO_LIST 박스 */
+.title {
+  width: 300px;
+  text-align: center;
+  font-weight: 800;
+  background-color: var(--box-bg);
+}
+
+/* div head */
+.head{
+  width: var(--content-width);
+  margin: 0 auto 12px;
+  display: grid;
+  grid-template-rows: auto auto;
+  row-gap: 8px;
+}
+
+.to_do_head{
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  background-color: var(--box-bg);
+}
+
+#addBtn {
+  justify-self: end;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+/* 버튼 */
+/* https://inpa.tistory.com/entry/CSS-%F0%9F%92%8D-%EA%B7%B8%EB%A6%BC%EC%9E%90box-shadow-%EB%94%94%EC%9E%90%EC%9D%B8-%F0%9F%96%8C%EF%B8%8F-%EB%AA%A8%EC%9D%8C */
+.btn {
+  padding: 11px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 999px;
+  background-color: var(--box-bg);
+  border: 1px solid var(--line);
+  box-shadow: 3px 3px #555555;
+  color: var(--text);
+}
+
+.btn:hover{
+  background-color: #e0e1e1;
+}
+
+.btn:active{
+  transform: translateY(1px) translateX(1px);
+}
+
+/* list 파트 */
+.body{
+  margin-top: 0;
+}
+
+.listbox{
+  width: var(--content-width);
+  margin: 0 auto;
+  border: 1px solid var(--line);
+  background-color: var(--box-bg);
+
+  min-height: 100px;
+  max-height: 520px;
+  overflow: auto;
+
+  padding: 12px;
+}
+
+#list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+
+#modal{
+  display: none;
+}
+
+#modal.on{
+  display: grid;
+  place-items: center;
+  position:fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(240, 240, 240, 0.55);
+}
+
+#modalbody{
+  width: 520px;
+  background-color: rgba(248, 248, 250, 0.92);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  padding: 18px 16px 16px;
+  position: relative;
+}
+
+#closeBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 20px;
+  color: var(--text);
+}
+
+#closeBtn:hover{
+  background-color: #a0a1a4;
+  border-radius: 999px;
+}
+
+#modaltitle {
+  margin: 6px 0 14px;
+  font-weight: 800;
+}
+
+.form { 
+  display: grid; 
+  gap: 12px; 
+}
+
+.field { 
+  display: grid; 
+  gap: 6px; 
+}
+
+.field_label {
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+input[type="date"], input[type="text"] {
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background-color: var(--field-bg);
+  color: var(--text);
+  font-weight: 300;
+}
+
+.form_action {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.btn2 {
+  border-radius: 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  background-color: var(--field-bg);
+  color: var(--text);
+  font-weight: 700;
+  box-shadow: 3px 3px #78858c;
+}
+
+.btn2:hover{
+  background-color: #b8c8d7;
+}
+
+.btn2:active{
+  transform: translateY(1px) translateX(1px);
+}
+
